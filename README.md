@@ -1,0 +1,3 @@
+## CivScore
+
+This project represents an attempt to score people's understanding of those things which are necessary or advantageous to understand when interacting with politics as a civilian of a country. A high score indicates you understand the mechanisms and principles well enough to make reasonable choices. A middling score indicates that you understand a good amount but should improve, and this score would be met with reading/watching recommendations to understand political philosophy. A low score indicates that you are woefully ill equipped to participate in democratic procedures and should recuse yourself until you have raised your score.
